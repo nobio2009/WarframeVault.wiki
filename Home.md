@@ -28,7 +28,3 @@ Welcome to the **Base Arsenal Acquisition Wiki**—a structured reference for ob
 6. **Gild Modular Gear at Rank 30:** Zaws, Kitguns, MOAs, Hounds, and K-Drive Boards typically grant Mastery Rank only once gilded (or leveled to 30 for K-Drives) at their respective hub vendor.
 
 ---
-
-## Quick Maintenance Notes
-* **Flat Root Layout:** Keep all `.md` files in the root of the wiki repository and use `[[Page-Name]]` links—GitHub Wiki flattens folder paths automatically.
-* **Persistent Navigation:** Ensure `_Sidebar.md` is saved in the wiki root so the full 9-page section tree appears on every page.
