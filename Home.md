@@ -3,7 +3,7 @@
 A structured reference for obtaining non-Prime base **Warframes**, **Weapons**, **Companions**, and **Vehicles** through in-game progression, without spending Platinum.
 
 > **Scope:** base (non-Prime) items only. Prime pages are planned. See [Roadmap](#roadmap).
-> **Last verified against game version:** _[fill in version/date]_. Acquisition methods change with updates, so check in-game if something looks off.
+> **Last verified against game version:** Update 45(Tau update). Acquisition methods change with updates, so check in-game if something looks off.
 
 ---
 
